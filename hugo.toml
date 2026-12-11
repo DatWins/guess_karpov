@@ -1,4 +1,4 @@
-baseURL = "https://datwins.github.io/guess_fischer/"
+baseURL = "https://datwins.github.io/guess_karpov/"
 
 disableKinds = ["section", "taxonomy", "term", "RSS", "robotsTXT"]
 
@@ -6,7 +6,7 @@ defaultContentLanguage = "en"
 
 theme = "hugo-scroll"
 
-title = "Fisher No Fish – Guess the Move"
+title = "Guess the Move – Karpov"
 
 enableGitInfo = true
 enableEmoji = true
@@ -15,8 +15,8 @@ enableEmoji = true
     favicon = "images/favicon.png"
     images = ["images/cover-image.jpg"]
     title_guard = true
-    title = "Welcome to the games of Robert Fischer"
-    description = "Can you guess Fischer's moves?"
+    title = "Welcome to the games of Anatoly Karpov"
+    description = "Can you guess Karpov's moves?"
     language_menu = false
     show_current_lang = false
     hidedesignbyline = false

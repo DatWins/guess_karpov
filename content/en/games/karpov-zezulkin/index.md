@@ -1,0 +1,13 @@
+---
+title: "Karpov,An – Zezulkin,J"
+where: "6th Corsica Masters, 2002"
+year: 2002
+opening: "D77"
+moves: "d4 Nf6 Nf3 g6 g3 Bg7 Bg2 O-O c4 d5 O-O Nc6 Ne5 dxc4 Nxc6 bxc6 Bxc6 Bh3 Re1 Ng4 d5 Rb8 Nc3 Qc8 Qc2 Bd4 Nd1 Ne5 Be3 Qg4 f3 Bxe3+ Nxe3 Qd4 Qc3 Nxc6 dxc6 Qxc3 bxc3 Be6 Nc2 Rb6 Nd4 Bd5 Red1 e5 Nf5 Bxc6 Ne7+ Kg7 Nxc6 Rxc6 Rd5 Kf6 Ra5 a6 Rd1 Ke6 Rdd5 f6 Rdc5 Rxc5 Rxc5 Kd6 Rxc4 Rb8 Ra4 Rb6 Kf2 Rc6 Ke1 Kc5 Kd2 Rb6 Kc2 Kb5 Rb4+ Kc5 Re4 Kd5 Ra4 Kc5 Ra5+ Kd6 h4 h6 g4 Ke6 c4 f5 c5 Rc6 e4 fxe4 fxe4 g5 hxg5 hxg5 Kd3 Kd7 Kc4 Re6 Ra3 Rf6 Kd5 Rf4 Rh3 Rf2 Rh7+ Kc8 a4 Kb7 Rg7 Ra2 Rxg5 Rxa4 Rg8 Rd4+ Kxe5 Rd1 Rf8 Rg1 Rf4 Kc6 Kf6 Kxc5 e5 Kd5 e6 Re1 e7 c5 Kf7 c4 e8=Q Rxe8 Kxe8 c3 g5"
+startply: 6
+side: "w"
+pars: [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2]
+---
+Karpov,An – Zezulkin,J, 6th Corsica Masters, 2002. D77. White to find 67 moves; the game ends in resignation. Par for the game is 100.
+
+{{< guessgame >}}

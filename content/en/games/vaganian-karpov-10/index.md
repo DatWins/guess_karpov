@@ -1,0 +1,13 @@
+---
+title: "Vaganian, Rafael A – Karpov, Anatoly"
+where: "World Cup, 1989"
+year: 1989
+opening: "E18"
+moves: "d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O Nc3 Ne4 Nxe4 Bxe4 Ne1 Bxg2 Nxg2 d5 Qa4 dxc4 Qxc4 c5 dxc5 Bxc5 Be3 Nd7 Rfd1"
+startply: 6
+side: "b"
+pars: [9,9,9,9,9,9,9,9,9,9,10]
+---
+Vaganian, Rafael A – Karpov, Anatoly, World Cup, 1989. E18. Black to find 11 moves; the game ends in resignation. Par for the game is 100.
+
+{{< guessgame >}}
